@@ -9,9 +9,9 @@
 <!-- Badges Row -->
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=engr-owais&label=Profile%20Views&color=58A6FF&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=owaistaha&label=Profile%20Views&color=58A6FF&style=for-the-badge)
 &nbsp;
-[![GitHub followers](https://img.shields.io/github/followers/engr-owais?label=Followers&style=for-the-badge&color=238636&logo=github)](https://github.com/engr-owais?tab=followers)
+[![GitHub followers](https://img.shields.io/github/followers/owaistaha?label=Followers&style=for-the-badge&color=238636&logo=github)](https://github.com/owaistaha?tab=followers)
 &nbsp;
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-F59E0B?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/owaistaha6h)
 
@@ -49,7 +49,7 @@ fun_fact: "I turn coffee into cross-platform apps ☕→📱"
 <td valign="top" width="50%">
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=engr-owais&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=owaistaha&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=8B949E" alt="Top Languages" />
 </div>
 
 </td>
@@ -96,15 +96,15 @@ fun_fact: "I turn coffee into cross-platform apps ☕→📱"
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=engr-owais&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=engr-owais&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=owaistaha&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF" alt="GitHub Stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=owaistaha&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak" />
 
 </div>
 
 <br/>
 
 <div align="center">
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=engr-owais&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&area_color=58A6FF" alt="Contribution Graph" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=owaistaha&theme=github-compact&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&area_color=58A6FF" alt="Contribution Graph" />
 </div>
 
 <!-- Divider -->
@@ -114,7 +114,7 @@ fun_fact: "I turn coffee into cross-platform apps ☕→📱"
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=engr-owais&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://github-profile-trophy.vercel.app/?username=owaistaha&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
