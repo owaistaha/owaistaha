@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1b27&height=160&section=header&text=Owais%20Taha&fontSize=48&fontColor=58A6FF&fontAlignY=40&desc=Full-Stack%20%26%20Flutter%20Engineer&descSize=16&descColor=8B949E&descAlignY=62" alt="header" />
+# Owais Taha
+### Full-Stack & Flutter Engineer
 
 <p>
   <a href="https://owaiscodes.vercel.app"><img src="https://img.shields.io/badge/Portfolio-owaiscodes.vercel.app-58A6FF?style=flat-square" /></a>
@@ -63,13 +64,9 @@ Browser-based fitness dashboard generating personalized training and nutrition p
 
 > More projects on my [portfolio](https://owaiscodes.vercel.app).
 
-## GitHub Stats
+## Stats
 
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=owaistaha&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owaistaha&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
-</div>
+![GitHub stats](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fowaistaha&label=Public%20Repos&query=%24.public_repos&style=flat-square&color=58A6FF)
+![Followers](https://img.shields.io/github/followers/owaistaha?label=Followers&style=flat-square&color=238636&logo=github)
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1b27&height=100&section=footer" alt="footer" />
-</div>
+<sub>Prefer live language/contribution graphs? Those are best generated with the <a href="https://github.com/marketplace/actions/github-readme-stats-action">github-readme-stats GitHub Action</a> now, since the old public demo endpoint (github-readme-stats.vercel.app) has been unreliable — it repeatedly hits Vercel's free-tier usage cap and returns broken images across many profiles. The Action commits a static SVG straight to your repo instead, so it always renders.</sub>
